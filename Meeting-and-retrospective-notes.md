@@ -43,6 +43,7 @@ Meeting and retrospective notes
 
 # Second Meeting With Product Owner:
 - Showed her our progress
-- Explain our next steps and current plan
+- Explained our next steps and current plan
 - Explained our pricing algorithm and loyalty points system
 - Demonstrated our flight-searching algorithm
+- Demonstrated booking a flight
