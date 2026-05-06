@@ -132,3 +132,10 @@ Removed unused tables. Cart was being handled externally. Available seats were r
 Added registration for planes
 
 <img width="1713" height="908" alt="image" src="https://github.com/user-attachments/assets/26f64e6a-3db8-4bf9-a4b8-d23641cfcfb1" />
+
+***
+
+### V20
+Added a search token for staff flight assignments
+
+<img width="1542" height="782" alt="image" src="https://github.com/user-attachments/assets/ea09231b-dc65-4637-857f-336b58354008" />
