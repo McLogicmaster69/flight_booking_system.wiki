@@ -20,6 +20,6 @@ Added two types of booker: user and guest.
 
 Greatly expanded information included in the database to include a lot of details related to the flights and seats. Flight information includes the planes, plane models and manufacturers. Seat information includes a dedicated table for seats as well as relevant tables for storing seats that have been bought and not been bought, as well as class types for the seats. Also added staff and admins to the database, as well as a way to store staff that are assigned to a flight and their position, such as pilot or attendant. Also created a table for login info to reduce redundancy in table design as user, staff and admin all share the feature of logging in.
 
-<img width="1334" height="665" alt="DBv4" src="https://github.com/user-attachments/assets/e2655ca3-1324-42ca-9164-c7efef0595e8" />
+<img width="1634" height="665" alt="DBv4" src="https://github.com/user-attachments/assets/e2655ca3-1324-42ca-9164-c7efef0595e8" />
 
 ***
