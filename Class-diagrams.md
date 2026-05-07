@@ -25,7 +25,7 @@ The is an `ID` column and an `EMAIL` column, followed by two properties, `ALL` w
 
 ## Methods
 
-`protected fun <K> castRowElement(row: Array<Any?>, column: Column<K>): K`
+###`protected fun <K> castRowElement(row: Array<Any?>, column: Column<K>): K`
 
 Casts an element from a row using a column.
 ***
