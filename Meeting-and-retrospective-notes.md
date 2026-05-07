@@ -26,6 +26,7 @@ Meeting and retrospective notes
   - Chatbot
   - Loyalty rewards
   - About us page
+  - Multiple languages
 
 # Second Meeting:
 - Checked in on everyone
