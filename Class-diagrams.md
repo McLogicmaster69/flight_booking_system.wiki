@@ -39,6 +39,7 @@ The column the value came from.
 
 `val columnVal: Any?`
 The value.
+***
 
 # Data Class
 ## Overview
