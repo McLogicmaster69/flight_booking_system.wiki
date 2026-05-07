@@ -1,3 +1,177 @@
+# Args
+## `DestinationArgs`
+### Overview
+
+Defines a path between two destinations.
+
+### Properties
+
+`val startDestination: Int`
+
+The start destination.
+***
+
+`val endDestination: Int`
+
+The end destination.
+***
+
+## `GroupByArgs`
+### Overview
+
+Defines how a query is grouped.
+
+### Properties
+
+`val groupClause: String`
+
+The clause used in the statement. `GROUP BY <clause>`.
+***
+
+`val havingArgs: HavingArgs? = null`
+
+Optional HAVING args.
+***
+
+## `HavingArgs`
+### Overview
+
+Defines the HAVING in a GROUP BY.
+
+### Properties
+
+`val havingClause: String`
+
+The clause used in the statement. `HAVING <clause>`.
+***
+
+`val havingArgs: List<Any?>`
+
+Arguments used to replace any ? in the clause.
+***
+
+## `IndexArgs`
+### Overview
+
+Used to create an index for a table.
+
+### Properties
+
+`val indexName: String`
+
+Name of the index.
+***
+
+`val columnName: String`
+The name of the column being indexed. Use brackets for an index of multiple columns.
+For example `(firstname, lastname)`.
+***
+
+## `JoinArgs`
+### Overview
+
+Defines how a query joins tables.
+
+### Properties
+
+`val joinType: String`
+
+The type of join.
+For example `INNER`.
+***
+
+`val rightTableJoin: String`
+
+The right table used in the join.
+***
+
+`val leftTableJoinColumn: String`
+The column being used in the left table.
+***
+
+`val rightTableJoinColumn: String`
+The column being used in the right table.
+***
+
+`val joinSelectColumns: List<String> = emptyList()`
+The columns being selected in the query from the right table.
+***
+
+`val leftTableJoin: String? = null`
+OPTIONAL: The left table used in the join.
+If left null, the table being queried will be used.
+***
+
+## `LimitArgs`
+### Overview
+
+Defines the `LIMIT` in a query.
+
+### Properties
+
+`val limitAmount: Int`
+
+The number of rows returned.
+
+## `MultipleJoinArgs`
+### Overview
+
+Defines multiple `JOIN` arguments in a query.
+***
+
+### Properties
+
+`val joinArgs: List<JoinArgs>`
+
+A list of `JOIN` arguments used in the query.
+***
+
+## `OrderArgs`
+### Overview
+
+A column used to order a query.
+
+### Properties
+
+`val orderColumn: String`
+
+The column being ordered by.
+***
+
+`val ascending: Boolean = true`
+
+If the order is ascending.
+***
+
+## `OrderByArgs`
+### Overview
+
+Defines how a query is ordered.
+
+### Properties
+
+`val orderArgs: List<OrderArgs>`
+
+A list of order args for each column.
+***
+
+## `WhereArgs`
+### Overview
+
+Defines the `WHERE` argument in a query.
+
+### Properties
+
+`val whereClause: String`
+
+The clause used in the statement. `WHERE <clause>`.
+***
+
+`val whereArgs: List<Any?>`
+
+Arguments used to replace any ? in the clause.
+***
+
 # Columns
 ## `Column<T>`
 ### Overview
