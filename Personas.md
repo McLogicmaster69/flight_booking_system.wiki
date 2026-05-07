@@ -38,6 +38,27 @@ This persona made us consider:
 
 ***
 
+# User stories:
+1. “As a frequent traveler,
+
+  I want to search for flights by entering my departure city, destination city, and travel dates,
+
+  so that I can view a list of available flights that match my itinerary.”
+
+2. “As a budget-conscious traveler,
+
+  I want to filter my flight search results by price, airline, and number of layovers,
+
+  so that I can easily find the cheapest and most direct options.”
+
+3. “As a user who has selected a flight,
+
+  I want to input my passenger details and securely process my credit card payment,
+
+  so that my seat is reserved and I receive a booking confirmation.”
+
+***
+
 Sources (Links Are In Order Of Appearance): 
 - https://www.shutterstock.com/image-vector/cartoon-illustration-family-four-437302261
 - https://www.shutterstock.com/image-vector/man-holding-smartphone-sweating-looking-distressed-2642321921
