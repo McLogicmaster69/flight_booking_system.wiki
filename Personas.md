@@ -35,3 +35,9 @@ This persona made us consider:
 * Limiting the number of entries on a page.
 * Adding filters to narrow the results down in the list of registered entries.
 * Adding a way to edit entries incase of a mistake/typo.
+
+Sources (Links Are In Order Of Appearance): 
+- https://www.shutterstock.com/image-vector/cartoon-illustration-family-four-437302261
+- https://www.shutterstock.com/image-vector/man-holding-smartphone-sweating-looking-distressed-2642321921
+- https://www.shutterstock.com/image-vector/illustration-pilot-wearing-full-attributes-flat-2668769131
+- https://www.shutterstock.com/image-vector/woman-office-worker-vector-flat-cartoon-410401258
