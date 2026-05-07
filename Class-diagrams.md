@@ -25,7 +25,7 @@ The is an `ID` column and an `EMAIL` column, followed by two properties, `ALL` w
 
 ## Methods
 
-### `protected fun <K> castRowElement(row: Array<Any?>, column: Column<K>): K`
+`protected fun <K> castRowElement(row: Array<Any?>, column: Column<K>): K`
 
 Casts an element from a row using a column.
 ***
@@ -74,55 +74,81 @@ Prints the contents of the table.
 ***
 
 `fun insertIntoDatabase(ignore: Boolean = false): Int`
+
 Inserts the current row into the table.
+***
 
 `fun generateToken(length: Int = 16): String`
+
 Generates a random alphanumeric token.
+***
 
 `fun generateSecureToken(): String`
+
 Generates a cryptographically secure token.
+***
 
 ## Properties overrides
 
 ### Required
 
 `abstract val tableName: String`
+
 The name of the table being created and accessed.
+***
 
 `abstract val tableColumns: List<Column<*>>`
+
 The columns that exist within the table. It would be useful to use the columns `object` created (for example, `GuestColumns.ALL`).
+***
 
 ### Optional
 
 `open val tableAdditionalSQL: String = ""`
+
 Used to specify additional SQL that will be used when creating the table (such as `UNIQUE`).
+***
 
 `open val initialRows: List<T> = emptyList<T>()`
+
 Used to specify the initial rows in the table. Can be used during testing.
+***
 
 `open val requiredTables: List<DataClass<*>> = emptyList<DataClass<*>>()`
+
 Used to specify which tables are required to be created before the initial rows are added. This should only be used in testing as improper use can result in the database freezing.
+***
 
 `open val indexes: List<IndexArgs> = emptyList()`
+
 Used to specify any indexes that exist within a table. Used to speed up search queries.
+***
 
 ## Method overrides
 
 ### Required
 
 `protected abstract fun mapDataToColumns(): Map<Column<*>, Any?>`
+
 Maps data stored in variables in the data class to columns stored in the table.
+***
 
 `protected abstract fun mapRowToData(row: Array<Any?>): T`
+
 Maps data retrieved from columns in a table to a variable.
+***
 
 `abstract fun debugData()`
+
 Should be used to display to the console the state of the class.
+***
 
 ### Optional
 
 `open fun initTable()`
+
 Is called once a table is initialised and all initial rows have been added.
+***
 
 ## Example code
 
