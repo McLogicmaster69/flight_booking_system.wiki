@@ -2,7 +2,7 @@
 ## `Column<T>`
 ### Overview
 
-This class is used to define a column within a table.
+Defines a column within a table.
 
 ### Properties
 
@@ -13,14 +13,32 @@ The name of the column.
 
 `val sqlType: String,`
 Information used to create the column, such as type and any additional properties.
-
-## `ColumnValue`
+***
 
 ### Example
 
 ```
 val NAME = Column<String>("name", "STRING NOT NULL")
 ```
+
+## `ColumnValue`
+### Overview
+
+Store a value retrieved from a column in a row in a table.
+
+### Properties
+
+`val table: String`
+
+The table the value came from.
+***
+
+`val column: String`
+The column the value came from.
+***
+
+`val columnVal: Any?`
+The value.
 
 # Data Class
 ## Overview
