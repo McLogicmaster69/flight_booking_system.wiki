@@ -1,13 +1,114 @@
 # Data Class
 ## Overview
 
-This class is used to easily implement tables in the database. You do so by inheriting from `DataClass<T>` where `T` is the child class.
+This class is used to easily implement tables in the database. You do so by inheriting from `DataClass<T>` where `T` is the child class. Each instance of a data class represents a row in a table.
 
 ## Companion object
 
 It is recommended to have a companion object attached to your class. Within this companion object, you should store `EMPTY` which is an empty instance of your data class. This will make it easier to run functions in the data class. Furthermore, it is recommended to have functions for querying the database, updating the record and deleting it. These functions should use your `EMPTY` variable and run the functions available in the base `DataClass`
 
+## Columns
+
+I highly recommend creating an `object` to store the columns used within a table. This `object` will make it much easier to reference columns that exist within a table. For example:
+
+```
+object GuestColumns {
+    val ID = Column<Int>("id", "INTEGER PRIMARY KEY AUTOINCREMENT")
+    val EMAIL = Column<String>("email", "VARCHAR NOT NULL")
+
+    val ALL = listOf(ID, EMAIL)
+    val COLUMN_NAMES = ALL.map { it.name }
+}
+```
+
+The is an `ID` column and an `EMAIL` column, followed by two properties, `ALL` which gives a list of all columns (useful later), and `COLUMN_NAMES` which gives a list of all column names. I recommend using the above code as a template.
+
+## Methods
+
+`protected fun <K> castRowElement(row: Array<Any?>, column: Column<K>): K`
+Casts an element from a row using a column.
+
+`protected fun castDateRowElement(row: Array<Any?>, column: Column<*>): LocalDate`
+Casts a date from a row using a column.
+
+`protected fun castTimeRowElement(row: Array<Any?>, column: Column<*>): LocalTime`
+Casts a time from a row using a column.
+
+`fun update(): Int`
+Updates the current row in the database.
+
+`fun updateTable(values: Map<Column<*>, Any?>, whereArgs: WhereArgs): Int`
+Updates rows in the table matching the given condition.
+
+`fun delete(): Int`
+Deletes the current row from the database.
+
+```
+fun queryDatabase(
+        multipleJoinArgs: MultipleJoinArgs? = null,
+        whereArgs: WhereArgs? = null,
+        orderByArgs: OrderByArgs? = null,
+        limitArgs: LimitArgs? = null,
+        groupByArgs: GroupByArgs? = null,
+    ): List<QueryResult<T>>
+```
+Queries the database.
+
+`fun debugTable()`
+Prints the contents of the table.
+
+`fun insertIntoDatabase(ignore: Boolean = false): Int`
+Inserts the current row into the table.
+
+`fun generateToken(length: Int = 16): String`
+Generates a random alphanumeric token.
+
+`fun generateSecureToken(): String`
+Generates a cryptographically secure token.
+
 ## Properties overrides
+
+### Required
+
+`abstract val tableName: String`
+The name of the table being created and accessed.
+
+`abstract val tableColumns: List<Column<*>>`
+The columns that exist within the table. It would be useful to use the columns `object` created (for example, `GuestColumns.ALL`).
+
+### Optional
+
+`open val tableAdditionalSQL: String = ""`
+Used to specify additional SQL that will be used when creating the table (such as `UNIQUE`).
+
+`open val initialRows: List<T> = emptyList<T>()`
+Used to specify the initial rows in the table. Can be used during testing.
+
+`open val requiredTables: List<DataClass<*>> = emptyList<DataClass<*>>()`
+Used to specify which tables are required to be created before the initial rows are added. This should only be used in testing as improper use can result in the database freezing.
+
+`open val indexes: List<IndexArgs> = emptyList()`
+Used to specify any indexes that exist within a table. Used to speed up search queries.
+
+## Method overrides
+
+### Required
+
+`protected abstract fun mapDataToColumns(): Map<Column<*>, Any?>`
+Maps data stored in variables in the data class to columns stored in the table.
+
+`protected abstract fun mapRowToData(row: Array<Any?>): T`
+Maps data retrieved from columns in a table to a variable.
+
+`abstract fun debugData()`
+Should be used to display to the console the state of the class.
+
+### Optional
+
+`open fun initTable()`
+Is called once a table is initialised and all initial rows have been added.
+
+## Example code
 
 ```
 data class GuestData(
