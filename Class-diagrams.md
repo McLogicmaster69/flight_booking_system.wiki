@@ -28,6 +28,8 @@ The is an `ID` column and an `EMAIL` column, followed by two properties, `ALL` w
 `protected fun <K> castRowElement(row: Array<Any?>, column: Column<K>): K`
 
 Casts an element from a row using a column.
+***
+
 
 `protected fun castDateRowElement(row: Array<Any?>, column: Column<*>): LocalDate`
 Casts a date from a row using a column.
