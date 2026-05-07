@@ -30,21 +30,30 @@ The is an `ID` column and an `EMAIL` column, followed by two properties, `ALL` w
 Casts an element from a row using a column.
 ***
 
-
 `protected fun castDateRowElement(row: Array<Any?>, column: Column<*>): LocalDate`
+
 Casts a date from a row using a column.
+***
 
 `protected fun castTimeRowElement(row: Array<Any?>, column: Column<*>): LocalTime`
+
 Casts a time from a row using a column.
+***
 
 `fun update(): Int`
+
 Updates the current row in the database.
+***
 
 `fun updateTable(values: Map<Column<*>, Any?>, whereArgs: WhereArgs): Int`
+
 Updates rows in the table matching the given condition.
+***
 
 `fun delete(): Int`
+
 Deletes the current row from the database.
+***
 
 ```
 fun queryDatabase(
@@ -55,10 +64,14 @@ fun queryDatabase(
         groupByArgs: GroupByArgs? = null,
     ): List<QueryResult<T>>
 ```
+
 Queries the database.
+***
 
 `fun debugTable()`
+
 Prints the contents of the table.
+***
 
 `fun insertIntoDatabase(ignore: Boolean = false): Int`
 Inserts the current row into the table.
