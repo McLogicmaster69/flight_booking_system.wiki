@@ -9,7 +9,7 @@ It is recommended to have a companion object attached to your class. Within this
 
 ## Properties overrides
 
-`
+```
 data class GuestData(
     override val id: Int = 0,
     var email: String = "",
@@ -53,4 +53,4 @@ data class GuestData(
         fun delete(id: Int): Int = GuestData(id = id).delete()
     }
 }
-`
+```
