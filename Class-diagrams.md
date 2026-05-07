@@ -87,18 +87,22 @@ The right table used in the join.
 ***
 
 `val leftTableJoinColumn: String`
+
 The column being used in the left table.
 ***
 
 `val rightTableJoinColumn: String`
+
 The column being used in the right table.
 ***
 
 `val joinSelectColumns: List<String> = emptyList()`
+
 The columns being selected in the query from the right table.
 ***
 
 `val leftTableJoin: String? = null`
+
 OPTIONAL: The left table used in the join.
 If left null, the table being queried will be used.
 ***
