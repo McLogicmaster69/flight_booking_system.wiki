@@ -1,3 +1,27 @@
+# Columns
+## `Column<T>`
+### Overview
+
+This class is used to define a column within a table.
+
+### Properties
+
+`val name: String`
+
+The name of the column.
+***
+
+`val sqlType: String,`
+Information used to create the column, such as type and any additional properties.
+
+## `ColumnValue`
+
+### Example
+
+```
+val NAME = Column<String>("name", "STRING NOT NULL")
+```
+
 # Data Class
 ## Overview
 
@@ -196,4 +220,3 @@ data class GuestData(
         fun delete(id: Int): Int = GuestData(id = id).delete()
     }
 }
-```
