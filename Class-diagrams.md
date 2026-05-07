@@ -63,6 +63,7 @@ Name of the index.
 ***
 
 `val columnName: String`
+
 The name of the column being indexed. Use brackets for an index of multiple columns.
 For example `(firstname, lastname)`.
 ***
