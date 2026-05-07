@@ -223,7 +223,7 @@ The value.
 # Data Class
 ## Overview
 
-This class is used to easily implement tables in the database. You do so by inheriting from `DataClass<T>` where `T` is the child class. Each instance of a data class represents a row in a table.
+This class is used to easily implement tables in the database. You do so by inheriting from `DataClass<T>` where `T` is the child class. Each instance of a data class represents a row in a table. Also need to add an instance (recommended to use the EMPTY instance) to the list of tables `DatabaseManager` manages.
 
 ## Companion object
 
