@@ -1,6 +1,6 @@
 # SkyBridge Airways - Flight Booking System Specifications
 
-## 📖 Overview
+## Overview
 The SkyBridge Airways Flight Booking System is a comprehensive web application designed to handle flight searches, reservations, user loyalty programs, and administrative management. 
 
 ### Core Features
@@ -12,7 +12,7 @@ The SkyBridge Airways Flight Booking System is a comprehensive web application d
 
 ---
 
-## 👥 User Roles & Permissions
+## User Roles & Permissions
 
 ### Registered Users
 * **Navigation:** Navbar displays a `Logout` button.
@@ -84,7 +84,7 @@ The SkyBridge Airways Flight Booking System is a comprehensive web application d
 
 ---
 
-## ⚙️ Management System (Admin Dashboard)
+## Management System (Admin Dashboard)
 
 *Only accessible to users with Staff/Admin credentials.*
 
@@ -100,13 +100,13 @@ The SkyBridge Airways Flight Booking System is a comprehensive web application d
 
 ---
 
-## 🔒 Security & Infrastructure
+## Security & Infrastructure
 * **Authentication:** 2-Factor Authentication (2FA) support.
 * **Verification:** Mandatory email verification during the sign-up process.
 * **Data Protection:** All sensitive user data (specifically passwords) are securely stored using cryptographic hashes.
 
 ---
 
-## 🗄️ Database Diagram
+## Database Diagram
 
 <img width="512" height="303" alt="image" src="https://github.com/user-attachments/assets/bb8117fb-1e54-4d2e-b673-a7573989e596" />
