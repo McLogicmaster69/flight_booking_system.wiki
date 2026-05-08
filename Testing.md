@@ -75,6 +75,6 @@ It is also important to note that these functions all serve the same purpose; al
 
 Moreover, we tested them seperately anyway to ensure that they function correctly and that they do not delete entries that are in use.
 
-[2850 HCI Evaluation.pdf](https://github.com/user-attachments/files/27520887/2850.HCI.Evaluation.pdf)
+[HCI Evaluation.pdf](https://github.com/user-attachments/files/27520887/2850.HCI.Evaluation.pdf)
 [P1.txt](https://github.com/user-attachments/files/27520888/P1.txt)
 [P2.txt](https://github.com/user-attachments/files/27520889/P2.txt)
