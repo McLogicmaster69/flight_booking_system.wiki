@@ -139,6 +139,3 @@ The SkyBridge Airways Flight Booking System is a comprehensive web application d
 
 ---
 
-## Database Diagram
-
-<img width="512" height="303" alt="image" src="https://github.com/user-attachments/assets/bb8117fb-1e54-4d2e-b673-a7573989e596" />
