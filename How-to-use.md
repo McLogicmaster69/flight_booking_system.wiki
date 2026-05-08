@@ -22,3 +22,8 @@ GEMINI_API_KEY=""
 EMAIL_USER=
 EMAIL_APP_PASSWORD=
 ```
+
+# Using the system
+## Admin log in
+
+If the admin account was seeded, you will be able to log into it at `/login`. Input the email and password from the admin seed file and then input the 2FA code that is sent to your email. Once logged in, you will be taken to `/admin`. Along the top you will have options to manage staff, manage flights, manage plane data, manage planes and manage routes.
