@@ -21,3 +21,5 @@
 * I want to be able to filter my search by the start or end destination
 * So that I can find the flight I am looking for
 * Because otherwise the page will be cluttered with irrelevant entries
+
+__All job stories are based on the personas__
