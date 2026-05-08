@@ -31,13 +31,27 @@ The SkyBridge Airways Flight Booking System is a comprehensive web application d
 ## 🖥️ Main Pages
 
 ### 1. Homepage
+
 * **Hero Section:** Features a prominent "Where to next?" search card positioned over a background image.
   * Inputs: `From` (Origin), `To` (Destination), and `Departure Date`.
   * Form validation ensures destinations are selected from a valid datalist and departure dates cannot be in the past.
   * Submitting the form redirects the user to the `Book` page with the inputs preserved.
+
 * **Feature Cards:** * **SkyBridge Loyalty:** Dynamically updates based on login status (prompts guests to "Create Account", and gives logged-in users a link to "Go to Loyalty Rewards").
   * **Manage Your Journey:** Quick link to access itineraries.
   * **Need Assistance?:** Quick link to the Help Center / AI Chatbot.
+
+* **Examples:** 
+
+  * [British Airways](https://www.britishairways.com/travel/home/public/en_us/)
+    
+    <img width="512" height="238" alt="British Airways Example" src="https://github.com/user-attachments/assets/74f5ddf4-e00f-45d2-9b1d-27d33e61f342"/>
+    
+  * [Etihad Airways](https://www.etihad.com/en-gb/)
+    
+    <img width="512" height="244" alt="Etihad Airways Example" src="https://github.com/user-attachments/assets/c50aec13-1e9c-486e-96d1-4df68dfce7c9" />
+
+
 
 ### 2. Book
 * **Search Interface:** Displays an expanded version of the homepage search bar.
@@ -48,10 +62,28 @@ The SkyBridge Airways Flight Booking System is a comprehensive web application d
   * **Price:** Sort low-to-high, set maximum price, or define a price range.
 * **Fallback:** If no exact matches are found, the system displays the top 5 closest available options.
 
+* **Examples:** 
+
+  * [Etihad Airways](https://www.etihad.com/en-gb/book)    
+    
+    <img width="512" height="270" alt="image" src="https://github.com/user-attachments/assets/2e489e29-597c-48fe-81f6-1de951cf7fda" />
+
+    
+  * [AerLingus](https://www.aerlingus.com/app/plan/plan)
+    
+    <img width="512" height="245" alt="image" src="https://github.com/user-attachments/assets/e2111361-2ea6-402d-8a86-7320fa98e441" />
+
 ### 3. Manage
-* **Access:** * *Logged-in:* Lists all active bookings.
+* **Access:**
+  * *Logged-in:* Lists all active bookings.
   * *Guest:* Prompts for Reference Number + Last Name.
 * **Capabilities:** Users can modify passenger details, change flight dates, update seat selections, or cancel their booking entirely.
+
+* **Examples:** 
+
+  * [Gulf Air](https://flights.gulfair.com/mmb )    
+    
+    <img width="512" height="244" alt="image" src="https://github.com/user-attachments/assets/86df0b01-3074-494e-b709-2f40f5d47ac5" />
 
 ### 4. Loyalty Rewards
 * **Logged-In View:**
@@ -88,7 +120,7 @@ The SkyBridge Airways Flight Booking System is a comprehensive web application d
 
 *Only accessible to users with Staff/Admin credentials.*
 
-* **Analytics Dashboard:** Visual representation of system data (utilizing Chart.js).
+* **Analytics Dashboard:** Visual representation of system data.
   * *Most Popular Times:* Bar chart showing historical booking times vs. predicted future growth.
   * *Most Popular Routes:* Bar chart showing the most highly trafficked flight paths.
   * *Time Filters:* Ability to filter analytics by the last 7, 30, 90, or 365 days.
