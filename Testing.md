@@ -8,7 +8,7 @@ In order to merge onto main, all automated tests must pass. The commands that mu
 ./gradlew ktlintCheck
 ```
 
-The Kotlin lint check is to ensure that all code is formatted to an acceptable standard.
+The Kotlin lint check is to ensure that all code is formatted to an acceptable standard. The normal test is to check that the program compiles and passes some basic tests.
 
 ## Tests
 
