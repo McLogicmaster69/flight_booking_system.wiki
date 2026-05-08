@@ -1,4 +1,22 @@
 # Automated Tests:
+## Merging
+
+In order to merge onto main, all automated tests must pass. The commands that must pass are:
+
+```
+./gradlew test
+./gradlew ktlintCheck
+```
+
+The Kotlin lint check is to ensure that all code is formatted to an acceptable standard.
+
+## Tests
+
+The automated tests in `./gradlew test` include:
+
+* Database tests
+* Base data class tests
+* Route tests
 
 # Manual Tests:
 
