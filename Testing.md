@@ -38,7 +38,7 @@ Through our UX pilot testing and HCI evaluation, we tested many of the route fun
   - handleUpdateFlightPost()
   - handleDeleteFlightPost()
 
-You can refer to the metrics in [2850 HCI Evaluation.pdf](https://github.com/user-attachments/files/27520887/2850.HCI.Evaluation.pdf), or the server logs in 
+You can refer to the metrics in [HCI Evaluation.pdf](https://github.com/user-attachments/files/27520887/2850.HCI.Evaluation.pdf), or the server logs in 
 [P1.txt](https://github.com/user-attachments/files/27520888/P1.txt) and
 [P2.txt](https://github.com/user-attachments/files/27520889/P2.txt)
 
